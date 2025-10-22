@@ -1,0 +1,104 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>🍀 Celtic Motors - Tienda de Autos Irlandesa</title>
+    <link rel="stylesheet" href="styles.css">
+    <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@400;600&family=Open+Sans:wght@300;400;600&display=swap" rel="stylesheet">
+</head>
+<body>
+    <header class="header">
+        <div class="container">
+            <div class="logo">
+                <h1>🍀 Celtic Motors</h1>
+                <p class="tagline">"Where Irish Luck Meets Automotive Excellence"</p>
+            </div>
+            <nav class="nav">
+                <ul>
+                    <li><a href="#home">Inicio</a></li>
+                    <li><a href="#inventory">Inventario</a></li>
+                    <li><a href="#about">Nosotros</a></li>
+                    <li><a href="#contact">Contacto</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <main class="main">
+        <section class="hero">
+            <div class="container">
+                <h2>Encuentra tu Auto Perfecto en Celtic Motors</h2>
+                <p>Desde Dublín hasta tu garaje - la mejor selección de vehículos con la suerte irlandesa</p>
+            </div>
+        </section>
+
+        <section class="search-section">
+            <div class="container">
+                <div class="search-container">
+                    <h3>🔍 Buscar Vehículos</h3>
+                    
+                    <div class="search-filters">
+                        <div class="filter-group">
+                            <label for="search-input">Buscar por marca o modelo:</label>
+                            <input type="text" id="search-input" placeholder="Ej: Ford, BMW, Focus, X5...">
+                        </div>
+                        
+                        <div class="filter-group">
+                            <label for="price-min">Precio mínimo ($):</label>
+                            <input type="number" id="price-min" placeholder="0" min="0">
+                        </div>
+                        
+                        <div class="filter-group">
+                            <label for="price-max">Precio máximo ($):</label>
+                            <input type="number" id="price-max" placeholder="800000" min="0">
+                        </div>
+                        
+                        <button id="search-btn" class="search-btn">🍀 Buscar con Suerte Irlandesa</button>
+                        <button id="clear-btn" class="clear-btn">Limpiar Filtros</button>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section class="results-section">
+            <div class="container">
+                <div class="results-header">
+                    <h3 id="results-title">Nuestros Vehículos Disponibles</h3>
+                    <span id="results-count" class="results-count"></span>
+                </div>
+                
+                <div id="results-container" class="results-container">
+                    <!-- Los resultados se mostrarán aquí dinámicamente -->
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-section">
+                    <h4>🍀 Celtic Motors</h4>
+                    <p>Tu concesionario de confianza con tradición irlandesa</p>
+                </div>
+                <div class="footer-section">
+                    <h4>Contacto</h4>
+                    <p>📞 +353 1 234 5678</p>
+                    <p>📧 info@celticmotors.ie</p>
+                </div>
+                <div class="footer-section">
+                    <h4>Ubicación</h4>
+                    <p>🏛️ Temple Bar, Dublín</p>
+                    <p>Irlanda</p>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2024 Celtic Motors. Todos los derechos reservados. 🍀</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>

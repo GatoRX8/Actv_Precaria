@@ -65,10 +65,10 @@ git clone https://github.com/tu-usuario/celtic-motors.git
 searchCarsByText(cars, "Ford")
 
 // Filtrar por precio
-filterCarsByPriceRange(cars, 20000, 40000)
+filterCarsByPriceRange(cars, 400000, 600000)
 
 // Búsqueda combinada
-searchCars("BMW", 30000, 50000)
+searchCars("BMW", 500000, 800000)
 ```
 
 ### Estadísticas
