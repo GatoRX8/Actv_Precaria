@@ -32,13 +32,6 @@ Una tienda de autos con un toque irlandés único, desarrollada con programació
 - **JavaScript ES6+**: Programación funcional pura
 - **Fonts**: Cinzel (títulos) y Open Sans (texto)
 
-## 🎨 Diseño Irlandés
-
-- **Colores**: Verde irlandés (#28a745) y naranja celta (#fd7e14)
-- **Tipografía**: Fuentes elegantes con toque celta
-- **Iconos**: Emojis temáticos (🍀, 🚗, ⛽, etc.)
-- **Patrones**: Elementos decorativos celtas
-
 ## 📱 Responsive Design
 
 - Grid layout adaptativo
